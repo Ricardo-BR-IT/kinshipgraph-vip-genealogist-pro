@@ -1,0 +1,28 @@
+{
+  "slug": "kinshipgraph-vip-genealogist-pro",
+  "name": "KinshipGraph & VIP Genealogist Pro",
+  "platform": "meta",
+  "niche": "Meta (Facebook, Instagram & WhatsApp Cloud) • Viral Genealogy & Social Similarity",
+  "pitch_summary": "Calculates AI kinship probability and friend similarity scores via Meta Graph API v21, monetizing viral reports with CronoCoins via Asaas PIX and visible VIP Gold badges that drive 4.2x higher user engagement.",
+  "price_display": "R$ 149,90/mês",
+  "actions": [
+    "compute_kinship_probability",
+    "generate_vip_badge",
+    "process_cronocoins_checkout"
+  ],
+  "sample_payload": {
+    "user_facebook_id": "fb_usr_998372104",
+    "target_friend_id": "fb_usr_883492019",
+    "analysis_depth": "deep_facial_and_graph_vector",
+    "cronocoins_tier": "gold_badge_bundle",
+    "asaas_pix_enabled": true,
+    "whatsapp_notification": true
+  },
+  "scopes": [
+    "public_profile",
+    "instagram_basic",
+    "whatsapp_business_messaging",
+    "pages_show_list"
+  ],
+  "payment_url": "https://buy.stripe.com/9B64gB6814pY8Ogawj9N20f"
+}
